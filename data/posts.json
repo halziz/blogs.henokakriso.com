@@ -1,0 +1,66 @@
+{
+  "updated": "2026-11-30",
+  "note": "All posts are demonstration content for layout evaluation. They are not accounts of completed personal projects and do not report measured results.",
+  "posts": [
+    {
+      "id": "boring-embedded-systems",
+      "title": "The Case for Boring Embedded Systems",
+      "dek": "Reliable hardware is often less exciting than the demo. That is usually the point.",
+      "url": "posts/boring-embedded-systems.html",
+      "category": "Embedded Systems",
+      "readingTime": "6 min",
+      "image": "assets/images/code.webp",
+      "imageAlt": "Code on a dark screen",
+      "featured": true,
+      "status": "Sample post / demonstration content"
+    },
+    {
+      "id": "physical-debugging",
+      "title": "Debugging Starts at the Bench",
+      "dek": "A short note on why physical checks should come before another software theory.",
+      "url": "posts/physical-debugging.html",
+      "category": "Hardware Practice",
+      "readingTime": "5 min",
+      "image": "assets/images/soldering-workshop.webp",
+      "imageAlt": "Soldering tools and electronics on a workbench",
+      "featured": false,
+      "status": "Sample post / demonstration content"
+    },
+    {
+      "id": "read-network-first",
+      "title": "Read the Network Before You Secure It",
+      "dek": "Visibility is not the same as protection, but it is a sensible place to begin.",
+      "url": "posts/read-network-first.html",
+      "category": "Cybersecurity",
+      "readingTime": "7 min",
+      "image": "assets/images/network-switch.webp",
+      "imageAlt": "Network equipment in a rack",
+      "featured": false,
+      "status": "Sample post / demonstration content"
+    },
+    {
+      "id": "local-ai-boundaries",
+      "title": "Local AI Needs Better Boundaries",
+      "dek": "An offline model is not automatically trustworthy. The refusal rule matters.",
+      "url": "posts/local-ai-boundaries.html",
+      "category": "Applied AI",
+      "readingTime": "6 min",
+      "image": "assets/images/ai-digital-human.webp",
+      "imageAlt": "Abstract digital human visualization",
+      "featured": false,
+      "status": "Sample post / demonstration content"
+    },
+    {
+      "id": "documentation-is-product",
+      "title": "Documentation Is Part of the Product",
+      "dek": "A system that cannot be understood and maintained is not finished.",
+      "url": "posts/documentation-is-product.html",
+      "category": "Engineering Practice",
+      "readingTime": "5 min",
+      "image": "assets/images/embedded-robotic-arm.webp",
+      "imageAlt": "Embedded robotic arm on a bench",
+      "featured": false,
+      "status": "Sample post / demonstration content"
+    }
+  ]
+}

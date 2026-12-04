@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Case for Boring Embedded Systems | Blogs | Henok Arega Akriso</title>
+<meta name="description" content="A sample field note about reliability, boring design choices and embedded systems that can be maintained.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://blogs.henokakriso.com/posts/boring-embedded-systems.html">
+<meta property="og:title" content="The Case for Boring Embedded Systems | Sample Post">
+<meta property="og:description" content="A sample field note about reliability, boring design choices and embedded systems that can be maintained.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blogs.henokakriso.com/posts/boring-embedded-systems.html">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/code.webp">
+<link rel="icon" type="image/png" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/blogs.css">
+<link rel="stylesheet" href="../assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / SAMPLE POST</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="../index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html">Blogs</a>
+      <a href="../index.html#notes">Notes</a>
+      <a class="is-active" href="../index.html#notes">All notes</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <header class="article-hero">
+    <div class="container">
+      <span class="sample-banner">SAMPLE POST | DEMONSTRATION CONTENT</span>
+      <h1>The Case for Boring Embedded Systems</h1>
+      <p class="article-dek">Reliable hardware is often less exciting than the demo. That is usually the point.</p>
+      <div class="article-meta">
+        <span><strong>Author</strong> SERGIO</span>
+        <span><strong>Category</strong> Embedded Systems</span>
+        <span><strong>Status</strong> Sample post / not a completed project</span>
+        <span><strong>Date</strong> Not assigned</span>
+        <span><strong>Reading</strong> 6 min</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article-image">
+    <div class="container">
+      <img src="../assets/images/code.webp" alt="Code on a dark screen" width="1400" height="900">
+      <figcaption>Illustrative image. No project or measurement is represented.</figcaption>
+    </div>
+  </figure>
+
+  <div class="container article-layout">
+    <nav class="article-nav" aria-label="On this page">
+      <span class="label">ON THIS PAGE</span>
+      <a href="#demo">The demo is not the system</a>
+      <a href="#boring">What boring looks like</a>
+      <a href="#habit">A small test habit</a>
+      <a href="#breaks">Where this breaks</a>
+      <a href="#closing">Closing note</a>
+    </nav>
+    <article class="article-body">
+      <section id="demo">
+        <h2>The demo is not the system</h2>
+        <p>A working demonstration answers a narrow question: does the idea function under favorable conditions, for a short time, with someone nearby who knows how it was built? A system answers a larger question: does it continue to behave acceptably when conditions change, when a part fails or when the original builder is unavailable?</p><p>Embedded work makes this distinction visible. A board can boot on a bench and still fail in an enclosure. A sensor can produce a clean reading in a laboratory and drift in a real environment. Firmware can pass a quick test and still hide a recovery path that has never been exercised.</p><div class="callout">This is illustrative content. It does not describe a completed project, a tested device or a measured reliability result.</div>
+      </section>
+      <section id="boring">
+        <h2>What boring looks like</h2>
+        <p>Boring design is not the absence of ambition. It is the decision to remove unnecessary uncertainty from the parts of a system that must work every day. That can mean a familiar microcontroller family, a conservative power design, a small set of well-understood libraries and an enclosure that can actually be opened for service.</p><p>Boring choices are easier to review. They produce documentation that another person can follow. They reduce the number of unusual dependencies that need to be rediscovered during maintenance. They also make failure investigation less dramatic, because the number of plausible causes is smaller.</p><blockquote class="pullquote">A system that can be repaired is more valuable than a prototype that can only be admired.</blockquote>
+      </section>
+      <section id="habit">
+        <h2>A small test habit</h2>
+        <p>One useful habit is to write down the conditions under which a test passed. Not only the result, but the supply voltage, the connected peripherals, the firmware revision, the ambient condition and the parts that were substituted. The record does not need to be elaborate. It needs to be specific enough that a future reader can tell whether the test still applies.</p><p>The second habit is to test the recovery path. Restart the device with a missing sensor. Interrupt an update. Disconnect the network in the middle of a transaction. A recovery path that has never been exercised is a hypothesis, not a feature.</p>
+      </section>
+      <section id="breaks">
+        <h2>Where this breaks</h2>
+        <p>Boring design can become an excuse for avoiding change. A familiar component may no longer be the right one. A conservative architecture may hide a structural problem. The point is not to worship stability but to make risk visible and deliberate.</p><p>There is also a cost to testing. Time spent documenting conditions is time not spent building. The trade-off should be proportional to the consequence of failure. A classroom prototype and a device used in a clinic do not need the same process.</p>
+      </section>
+      <section id="closing">
+        <h2>Closing note</h2>
+        <p>The most interesting part of an embedded system may be the part that never becomes a story: the device that starts, does its job and remains serviceable. That is a modest goal. It is also a useful one.</p>
+      </section>
+    </article>
+    <aside class="article-aside">
+      <span class="label">NOTE RECORD</span>
+      <p><strong>Status</strong><br>Sample post. Not a report of completed work or measured results.</p>
+      <p><strong>Use</strong><br>This text is illustrative and should not be cited as a project record.</p>
+      <p><strong>Images</strong><br>Generic illustrative assets. They do not show a specific project.</p>
+      <a href="../index.html#notes">← All notes</a>
+    </aside>
+  </div>
+
+  <div class="article-footer">
+    <div class="container article-footer-inner">
+      <div class="article-footer-links">
+        <a href="../index.html">Blogs home</a>
+        <a href="../index.html#notes">All notes</a>
+        <a href="https://henokakriso.com">Back to Portfolio</a>
+      </div>
+      <button class="share-btn" type="button" data-share>Share post</button>
+    </div>
+  </div>
+
+  <section class="next-post">
+    <div class="container">
+      <span class="label">NEXT SAMPLE NOTE</span>
+      <a href="physical-debugging.html"><h2>Debugging Starts at the Bench →</h2></a>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="../assets/js/blogs.js" defer></script>
+</body>
+</html>

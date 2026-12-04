@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogs | Henok Arega Akriso | Field Notes</title>
+<meta name="description" content="Sample technical field notes on embedded systems, cybersecurity, applied AI and engineering practice by Henok Arega Akriso.">
+<link rel="canonical" href="https://blogs.henokakriso.com/">
+<meta property="og:title" content="Blogs | Henok Arega Akriso | Field Notes">
+<meta property="og:description" content="Sample technical field notes on engineering, hardware and applied AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blogs.henokakriso.com/">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/code.webp">
+<link rel="icon" type="image/png" href="assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/blogs.css">
+<link rel="stylesheet" href="assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / FIELD NOTES</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="is-active" href="index.html">Blogs</a>
+      <a href="#notes">Notes</a>
+      <a href="#topics">Topics</a>
+      <a href="#about">About</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="label">SERGIO / BLOGS</span>
+        <span class="label">05 SAMPLE NOTES / NO DATES ASSIGNED</span>
+      </div>
+      <h1>NOTES FROM<br>THE <span>WORKBENCH.</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-lede">Short technical notes on hardware, firmware, networks, applied AI and the practice of building systems that can be understood after the demo. Every entry on this first version is sample content for layout evaluation.</p>
+        <p class="hero-note">No post should be read as a claim of completed research, a deployed product or a measured result. The writing exists to test structure, typography and navigation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured note</h2>
+        <p data-post-count>04 NOTES</p>
+      </div>
+      <div data-featured></div>
+      <noscript><p class="noscript">JavaScript is disabled. <a href="posts/boring-embedded-systems.html">Open the first sample note</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>More notes</h2>
+        <p>DEMONSTRATION CONTENT</p>
+      </div>
+      <div class="post-grid" data-posts></div>
+      <noscript>
+        <p class="noscript">Browse: <a href="posts/physical-debugging.html">Debugging Starts at the Bench</a>, <a href="posts/read-network-first.html">Read the Network Before You Secure It</a>, <a href="posts/local-ai-boundaries.html">Local AI Needs Better Boundaries</a>, <a href="posts/documentation-is-product.html">Documentation Is Part of the Product</a>.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="topic-section section" id="topics">
+    <div class="container">
+      <div class="topic-head">
+        <div>
+          <span class="label" style="color:#e88b6d">TOPIC INDEX / 01-05</span>
+          <h2 style="margin-top:14px">WHAT THE NOTES COVER.</h2>
+        </div>
+        <p>The topics are deliberately narrow. Each note stays close to a design decision, a failure mode or a practice that can be observed at the bench.</p>
+      </div>
+      <div class="topic-list" data-topics></div>
+    </div>
+  </section>
+
+  <section class="about-strip" id="about">
+    <div class="container about-grid">
+      <div>
+        <span class="label">ABOUT THIS BLOG</span>
+        <h2 style="margin-top:12px">A WORKBENCH LOG, NOT A PERSONAL DIARY.</h2>
+      </div>
+      <div>
+        <p>The main portfolio is the record of projects, education and professional direction. This blog is a separate space for shorter technical notes. It avoids personal claims that cannot be supported and marks sample material clearly.</p>
+        <p>When real notes are added, they should include the setup, the observation, the decision and the limitation. A clean result without context is not useful to someone trying to reproduce the work.</p>
+        <div class="about-tags">
+          <span>Embedded Systems</span>
+          <span>Cybersecurity</span>
+          <span>Applied AI</span>
+          <span>Hardware Practice</span>
+          <span>Documentation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="assets/js/blogs.js" defer></script>
+</body>
+</html>

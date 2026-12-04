@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Read the Network Before You Secure It | Blogs | Henok Arega Akriso</title>
+<meta name="description" content="A sample field note about network visibility, asset inventory and defensive security.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://blogs.henokakriso.com/posts/read-network-first.html">
+<meta property="og:title" content="Read the Network Before You Secure It | Sample Post">
+<meta property="og:description" content="A sample field note about network visibility, asset inventory and defensive security.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blogs.henokakriso.com/posts/read-network-first.html">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/network-switch.webp">
+<link rel="icon" type="image/png" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/blogs.css">
+<link rel="stylesheet" href="../assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / SAMPLE POST</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="../index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html">Blogs</a>
+      <a href="../index.html#notes">Notes</a>
+      <a class="is-active" href="../index.html#notes">All notes</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <header class="article-hero">
+    <div class="container">
+      <span class="sample-banner">SAMPLE POST | DEMONSTRATION CONTENT</span>
+      <h1>Read the Network Before You Secure It</h1>
+      <p class="article-dek">Visibility is not the same as protection, but it is a sensible place to begin.</p>
+      <div class="article-meta">
+        <span><strong>Author</strong> SERGIO</span>
+        <span><strong>Category</strong> Cybersecurity</span>
+        <span><strong>Status</strong> Sample post / not a completed project</span>
+        <span><strong>Date</strong> Not assigned</span>
+        <span><strong>Reading</strong> 7 min</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article-image">
+    <div class="container">
+      <img src="../assets/images/network-switch.webp" alt="Network equipment in a rack" width="1400" height="900">
+      <figcaption>Illustrative image. No monitored network or incident is represented.</figcaption>
+    </div>
+  </figure>
+
+  <div class="container article-layout">
+    <nav class="article-nav" aria-label="On this page">
+      <span class="label">ON THIS PAGE</span>
+      <a href="#inventory">Inventory before defense</a>
+      <a href="#observe">What to observe</a>
+      <a href="#evidence">Evidence over volume</a>
+      <a href="#limits">Limits</a>
+      <a href="#closing">Closing note</a>
+    </nav>
+    <article class="article-body">
+      <section id="inventory">
+        <h2>Inventory before defense</h2>
+        <p>A security plan that does not know what exists on the network is difficult to evaluate. Asset inventory is the starting point: which devices are present, what they do, who owns them and what data they can reach. Without that list, every alert is missing context.</p><p>Inventory is also a maintenance tool. Unknown devices become unpatched devices. Unpatched devices become a permanent exception that nobody owns.</p>
+      </section>
+      <section id="observe">
+        <h2>What to observe</h2>
+        <p>A small environment can begin with a narrow set of observations: address assignments, DNS queries, authentication events and outbound connections. These sources do not provide complete coverage. They do provide a baseline that can be reviewed.</p><p>The goal is not to collect everything. It is to collect enough to answer a useful question: what changed, and does the change have a legitimate explanation?</p><div class="callout">This is illustrative content. No attack was simulated, no network was monitored and no detection performance is claimed.</div>
+      </section>
+      <section id="evidence">
+        <h2>Evidence over volume</h2>
+        <p>A small team cannot review an unlimited feed. A smaller set of well-labeled events is often more useful than a large stream that nobody reads. Each event should include the source, the time, the device, the observed behavior and a short note about why it matters.</p><p>Retention should be intentional. Keep what is needed for a plausible investigation and avoid storing credentials, message content or unrelated personal data.</p>
+      </section>
+      <section id="limits">
+        <h2>Limits</h2>
+        <p>Visibility does not prevent an incident. A monitoring system can miss behavior, produce false positives or create a false sense of coverage. It can also become a privacy problem if it collects more than it needs.</p><p>The honest position is that monitoring is one control among many. It supports investigation and response. It does not replace access control, patching, backups or a tested recovery plan.</p>
+      </section>
+      <section id="closing">
+        <h2>Closing note</h2>
+        <p>Before adding another security tool, check whether the basic picture exists. What is on the network? What is normal? What evidence would remain after something goes wrong?</p>
+      </section>
+    </article>
+    <aside class="article-aside">
+      <span class="label">NOTE RECORD</span>
+      <p><strong>Status</strong><br>Sample post. Not a report of completed work or measured results.</p>
+      <p><strong>Use</strong><br>This text is illustrative and should not be cited as a project record.</p>
+      <p><strong>Images</strong><br>Generic illustrative assets. They do not show a specific project.</p>
+      <a href="../index.html#notes">← All notes</a>
+    </aside>
+  </div>
+
+  <div class="article-footer">
+    <div class="container article-footer-inner">
+      <div class="article-footer-links">
+        <a href="../index.html">Blogs home</a>
+        <a href="../index.html#notes">All notes</a>
+        <a href="https://henokakriso.com">Back to Portfolio</a>
+      </div>
+      <button class="share-btn" type="button" data-share>Share post</button>
+    </div>
+  </div>
+
+  <section class="next-post">
+    <div class="container">
+      <span class="label">NEXT SAMPLE NOTE</span>
+      <a href="local-ai-boundaries.html"><h2>Local AI Needs Better Boundaries →</h2></a>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="../assets/js/blogs.js" defer></script>
+</body>
+</html>

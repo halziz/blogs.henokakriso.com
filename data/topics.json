@@ -1,0 +1,25 @@
+{
+  "updated": "2026-11-30",
+  "topics": [
+    {
+      "label": "Embedded Systems",
+      "description": "Firmware, boards, sensors and the discipline of making hardware behave."
+    },
+    {
+      "label": "Cybersecurity",
+      "description": "Defensive thinking, network visibility and evidence."
+    },
+    {
+      "label": "Applied AI",
+      "description": "Small models, local deployment and honest limits."
+    },
+    {
+      "label": "Engineering Practice",
+      "description": "Documentation, testing, maintenance and the unglamorous parts."
+    },
+    {
+      "label": "Hardware Practice",
+      "description": "Bench work, tools, debugging and physical iteration."
+    }
+  ]
+}

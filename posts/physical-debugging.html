@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Debugging Starts at the Bench | Blogs | Henok Arega Akriso</title>
+<meta name="description" content="A sample field note about physical debugging, inspection and hardware troubleshooting discipline.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://blogs.henokakriso.com/posts/physical-debugging.html">
+<meta property="og:title" content="Debugging Starts at the Bench | Sample Post">
+<meta property="og:description" content="A sample field note about physical debugging, inspection and hardware troubleshooting discipline.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blogs.henokakriso.com/posts/physical-debugging.html">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/soldering-workshop.webp">
+<link rel="icon" type="image/png" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/blogs.css">
+<link rel="stylesheet" href="../assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / SAMPLE POST</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="../index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html">Blogs</a>
+      <a href="../index.html#notes">Notes</a>
+      <a class="is-active" href="../index.html#notes">All notes</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <header class="article-hero">
+    <div class="container">
+      <span class="sample-banner">SAMPLE POST | DEMONSTRATION CONTENT</span>
+      <h1>Debugging Starts at the Bench</h1>
+      <p class="article-dek">A short note on why physical checks should come before another software theory.</p>
+      <div class="article-meta">
+        <span><strong>Author</strong> SERGIO</span>
+        <span><strong>Category</strong> Hardware Practice</span>
+        <span><strong>Status</strong> Sample post / not a completed project</span>
+        <span><strong>Date</strong> Not assigned</span>
+        <span><strong>Reading</strong> 5 min</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article-image">
+    <div class="container">
+      <img src="../assets/images/soldering-workshop.webp" alt="Soldering tools and electronics on a workbench" width="1400" height="900">
+      <figcaption>Illustrative image. Tools shown are not a record of a specific repair.</figcaption>
+    </div>
+  </figure>
+
+  <div class="container article-layout">
+    <nav class="article-nav" aria-label="On this page">
+      <span class="label">ON THIS PAGE</span>
+      <a href="#first">Check the physical layer first</a>
+      <a href="#sequence">A simple sequence</a>
+      <a href="#limits">What this does not prove</a>
+      <a href="#closing">Closing note</a>
+    </nav>
+    <article class="article-body">
+      <section id="first">
+        <h2>Check the physical layer first</h2>
+        <p>When a device behaves unpredictably, the temptation is to open the editor and read the firmware again. That is sometimes correct. It is rarely the first thing to do. A loose connector, a damaged cable, a cold joint or a power rail outside tolerance can produce behavior that looks exactly like a software bug.</p><p>Physical inspection is not a lesser form of debugging. It is a way to eliminate a large class of causes before adding more variables to the investigation.</p>
+      </section>
+      <section id="sequence">
+        <h2>A simple sequence</h2>
+        <p>A practical sequence is: inspect, measure, isolate, then change one thing. Inspect the board for obvious damage. Measure the supply and the relevant signal levels. Isolate the smallest reproducible setup. Change one variable at a time and record what happened.</p><p>This sequence is slower than guessing. It is usually faster than guessing repeatedly.</p><ul><li>Look for heat, odor, damaged insulation or displaced components.</li><li>Confirm the supply and ground before trusting a digital reading.</li><li>Remove unrelated peripherals to reduce the search space.</li><li>Record the change before making the next one.</li></ul>
+      </section>
+      <section id="limits">
+        <h2>What this does not prove</h2>
+        <p>A clean physical inspection does not prove that the firmware is correct. It only removes some explanations. A stable supply does not guarantee a stable system. A connection that works on the bench may fail when the enclosure is closed or when the cable is moved.</p><p>The value of the sequence is that it produces evidence. Evidence is more useful than a theory that has not been tested.</p>
+      </section>
+      <section id="closing">
+        <h2>Closing note</h2>
+        <p>Bench discipline is not glamorous. It is the difference between a fix and a coincidence. Start with what can be seen, measured and reproduced.</p>
+      </section>
+    </article>
+    <aside class="article-aside">
+      <span class="label">NOTE RECORD</span>
+      <p><strong>Status</strong><br>Sample post. Not a report of completed work or measured results.</p>
+      <p><strong>Use</strong><br>This text is illustrative and should not be cited as a project record.</p>
+      <p><strong>Images</strong><br>Generic illustrative assets. They do not show a specific project.</p>
+      <a href="../index.html#notes">← All notes</a>
+    </aside>
+  </div>
+
+  <div class="article-footer">
+    <div class="container article-footer-inner">
+      <div class="article-footer-links">
+        <a href="../index.html">Blogs home</a>
+        <a href="../index.html#notes">All notes</a>
+        <a href="https://henokakriso.com">Back to Portfolio</a>
+      </div>
+      <button class="share-btn" type="button" data-share>Share post</button>
+    </div>
+  </div>
+
+  <section class="next-post">
+    <div class="container">
+      <span class="label">NEXT SAMPLE NOTE</span>
+      <a href="read-network-first.html"><h2>Read the Network Before You Secure It →</h2></a>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="../assets/js/blogs.js" defer></script>
+</body>
+</html>

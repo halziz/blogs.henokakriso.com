@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documentation Is Part of the Product | Blogs | Henok Arega Akriso</title>
+<meta name="description" content="A sample field note about documentation, handover and maintainable engineering work.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://blogs.henokakriso.com/posts/documentation-is-product.html">
+<meta property="og:title" content="Documentation Is Part of the Product | Sample Post">
+<meta property="og:description" content="A sample field note about documentation, handover and maintainable engineering work.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blogs.henokakriso.com/posts/documentation-is-product.html">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/embedded-robotic-arm.webp">
+<link rel="icon" type="image/png" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/blogs.css">
+<link rel="stylesheet" href="../assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / SAMPLE POST</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="../index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html">Blogs</a>
+      <a href="../index.html#notes">Notes</a>
+      <a class="is-active" href="../index.html#notes">All notes</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <header class="article-hero">
+    <div class="container">
+      <span class="sample-banner">SAMPLE POST | DEMONSTRATION CONTENT</span>
+      <h1>Documentation Is Part of the Product</h1>
+      <p class="article-dek">A system that cannot be understood and maintained is not finished.</p>
+      <div class="article-meta">
+        <span><strong>Author</strong> SERGIO</span>
+        <span><strong>Category</strong> Engineering Practice</span>
+        <span><strong>Status</strong> Sample post / not a completed project</span>
+        <span><strong>Date</strong> Not assigned</span>
+        <span><strong>Reading</strong> 5 min</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article-image">
+    <div class="container">
+      <img src="../assets/images/embedded-robotic-arm.webp" alt="Embedded robotic arm on a bench" width="1400" height="900">
+      <figcaption>Illustrative image. No completed system or deployment is represented.</figcaption>
+    </div>
+  </figure>
+
+  <div class="container article-layout">
+    <nav class="article-nav" aria-label="On this page">
+      <span class="label">ON THIS PAGE</span>
+      <a href="#handover">The handover test</a>
+      <a href="#belongs">What belongs in the document</a>
+      <a href="#maintenance">Maintenance is design</a>
+      <a href="#limits">Limits</a>
+      <a href="#closing">Closing note</a>
+    </nav>
+    <article class="article-body">
+      <section id="handover">
+        <h2>The handover test</h2>
+        <p>A useful test for documentation is the handover test. Give the system to someone who did not build it and ask them to perform a basic task: start it, inspect it, replace a part or explain what happens when a connection is lost. If they cannot do that without the original builder, the documentation is incomplete.</p><p>This test is uncomfortable because it exposes assumptions. It is also cheaper than discovering those assumptions during an incident.</p>
+      </section>
+      <section id="belongs">
+        <h2>What belongs in the document</h2>
+        <p>At minimum, a system should record its purpose, architecture, dependencies, setup steps, test procedure, known limitations and recovery path. It should identify the versions of the major components and the conditions under which the system was tested.</p><p>Good documentation is not a dump of every detail. It is a map of the decisions that a future reader cannot safely guess.</p><ul><li>Why this component or approach was chosen.</li><li>What was tested, and under which conditions.</li><li>What is known not to work.</li><li>What must be checked before making a change.</li></ul>
+      </section>
+      <section id="maintenance">
+        <h2>Maintenance is design</h2>
+        <p>Maintainability is not something added at the end. It is shaped by decisions made during design: whether the enclosure can be opened, whether logs are readable, whether the configuration is documented, whether a failed update can be recovered.</p><p>A system with a clear maintenance path is easier to improve. A system without one becomes fragile even if its original design was strong.</p>
+      </section>
+      <section id="limits">
+        <h2>Limits</h2>
+        <p>Documentation can become stale. It can also become a substitute for testing, as if a written procedure guarantees that the procedure works. The document should be exercised, not only written.</p><p>There is also a cost. For a short-lived prototype, full formal documentation may be unnecessary. The right level depends on the consequence of failure and the expected lifetime of the system.</p>
+      </section>
+      <section id="closing">
+        <h2>Closing note</h2>
+        <p>If the work matters beyond the demo, document it. The note does not need to be beautiful. It needs to help the next person make a safe decision.</p>
+      </section>
+    </article>
+    <aside class="article-aside">
+      <span class="label">NOTE RECORD</span>
+      <p><strong>Status</strong><br>Sample post. Not a report of completed work or measured results.</p>
+      <p><strong>Use</strong><br>This text is illustrative and should not be cited as a project record.</p>
+      <p><strong>Images</strong><br>Generic illustrative assets. They do not show a specific project.</p>
+      <a href="../index.html#notes">← All notes</a>
+    </aside>
+  </div>
+
+  <div class="article-footer">
+    <div class="container article-footer-inner">
+      <div class="article-footer-links">
+        <a href="../index.html">Blogs home</a>
+        <a href="../index.html#notes">All notes</a>
+        <a href="https://henokakriso.com">Back to Portfolio</a>
+      </div>
+      <button class="share-btn" type="button" data-share>Share post</button>
+    </div>
+  </div>
+
+  <section class="next-post">
+    <div class="container">
+      <span class="label">NEXT SAMPLE NOTE</span>
+      <a href="boring-embedded-systems.html"><h2>The Case for Boring Embedded Systems →</h2></a>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="../assets/js/blogs.js" defer></script>
+</body>
+</html>

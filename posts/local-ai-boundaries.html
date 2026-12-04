@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local AI Needs Better Boundaries | Blogs | Henok Arega Akriso</title>
+<meta name="description" content="A sample field note about offline AI, retrieval, refusal behavior and honest limitations.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://blogs.henokakriso.com/posts/local-ai-boundaries.html">
+<meta property="og:title" content="Local AI Needs Better Boundaries | Sample Post">
+<meta property="og:description" content="A sample field note about offline AI, retrieval, refusal behavior and honest limitations.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blogs.henokakriso.com/posts/local-ai-boundaries.html">
+<meta property="og:image" content="https://blogs.henokakriso.com/assets/images/ai-digital-human.webp">
+<link rel="icon" type="image/png" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/blogs.css">
+<link rel="stylesheet" href="../assets/css/sergio-theme.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="site-top">
+  <div class="container site-top-inner">
+    <span>BLOGS / SAMPLE POST</span>
+    <nav aria-label="Connected websites">
+      <a href="https://henokakriso.com">Portfolio</a>
+      <a href="https://research.henokakriso.com">Research</a>
+      <a href="https://products.henokakriso.com">Products</a>
+      <a href="https://arwe.henokakriso.com">ARWE</a>
+      <a href="https://journal.henokakriso.com">Journal</a>
+    </nav>
+    <a class="portfolio-link" href="https://henokakriso.com">Back to Portfolio</a>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="wordmark" href="../index.html" aria-label="Blogs home">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span>SERGIO / BLOGS<small>NOTES FROM THE WORKBENCH</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html">Blogs</a>
+      <a href="../index.html#notes">Notes</a>
+      <a class="is-active" href="../index.html#notes">All notes</a>
+      <a class="home-link" href="https://henokakriso.com">Portfolio ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <header class="article-hero">
+    <div class="container">
+      <span class="sample-banner">SAMPLE POST | DEMONSTRATION CONTENT</span>
+      <h1>Local AI Needs Better Boundaries</h1>
+      <p class="article-dek">An offline model is not automatically trustworthy. The refusal rule matters.</p>
+      <div class="article-meta">
+        <span><strong>Author</strong> SERGIO</span>
+        <span><strong>Category</strong> Applied AI</span>
+        <span><strong>Status</strong> Sample post / not a completed project</span>
+        <span><strong>Date</strong> Not assigned</span>
+        <span><strong>Reading</strong> 6 min</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article-image">
+    <div class="container">
+      <img src="../assets/images/ai-digital-human.webp" alt="Abstract digital human visualization" width="1400" height="900">
+      <figcaption>Illustrative image. No model, dataset or deployment is represented.</figcaption>
+    </div>
+  </figure>
+
+  <div class="container article-layout">
+    <nav class="article-nav" aria-label="On this page">
+      <span class="label">ON THIS PAGE</span>
+      <a href="#refusal">The refusal rule</a>
+      <a href="#practice">Boundaries in practice</a>
+      <a href="#evaluation">Evaluation questions</a>
+      <a href="#limits">Limits</a>
+      <a href="#closing">Closing note</a>
+    </nav>
+    <article class="article-body">
+      <section id="refusal">
+        <h2>The refusal rule</h2>
+        <p>A local language model can produce a fluent answer without having the information needed to support it. In an offline learning or support tool, that is not a minor issue. The user may have no easy way to check the answer against an external source.</p><p>A useful local system needs a refusal rule. When the available material does not cover the question, the system should say so. When confidence is low, it should ask for review rather than inventing certainty.</p>
+      </section>
+      <section id="practice">
+        <h2>Boundaries in practice</h2>
+        <div class="code-block"><span class="code-label">DEMONSTRATION / ANSWER POLICY</span>answer = retrieve_and_generate(query, local_index)
+if answer.supported_by_sources:
+    return answer.with_citations()
+if answer.confidence == "insufficient":
+    return "The local material does not cover this question."
+return "Please review this answer with a teacher."</div><p>This is illustrative pseudocode, not a tested implementation. The important design choice is that the system has a defined path for uncertainty. A model that always produces an answer has no such path.</p>
+      </section>
+      <section id="evaluation">
+        <h2>Evaluation questions</h2>
+        <p>A local AI tool should be evaluated on failure modes, not only on impressive examples. Does it identify out-of-scope questions? Does it cite the material it used? Does it preserve the user's privacy? Does it remain usable when the model or index is incomplete?</p><p>These questions are less exciting than a benchmark score. They are more relevant to whether the tool should be trusted in a real environment.</p>
+      </section>
+      <section id="limits">
+        <h2>Limits</h2>
+        <p>Offline deployment does not remove the need for maintenance. Models age, documents become stale and devices fail. A local system also has fewer opportunities to fall back on a remote service, which means its failure behavior must be designed deliberately.</p><p>This note does not claim that local AI is always better. It argues that local AI needs clearer boundaries if it is going to be useful.</p>
+      </section>
+      <section id="closing">
+        <h2>Closing note</h2>
+        <p>The most important feature of a local AI tool may be the sentence it uses when it does not know. Build that sentence before building the demo.</p>
+      </section>
+    </article>
+    <aside class="article-aside">
+      <span class="label">NOTE RECORD</span>
+      <p><strong>Status</strong><br>Sample post. Not a report of completed work or measured results.</p>
+      <p><strong>Use</strong><br>This text is illustrative and should not be cited as a project record.</p>
+      <p><strong>Images</strong><br>Generic illustrative assets. They do not show a specific project.</p>
+      <a href="../index.html#notes">← All notes</a>
+    </aside>
+  </div>
+
+  <div class="article-footer">
+    <div class="container article-footer-inner">
+      <div class="article-footer-links">
+        <a href="../index.html">Blogs home</a>
+        <a href="../index.html#notes">All notes</a>
+        <a href="https://henokakriso.com">Back to Portfolio</a>
+      </div>
+      <button class="share-btn" type="button" data-share>Share post</button>
+    </div>
+  </div>
+
+  <section class="next-post">
+    <div class="container">
+      <span class="label">NEXT SAMPLE NOTE</span>
+      <a href="documentation-is-product.html"><h2>Documentation Is Part of the Product →</h2></a>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="container closing-simple">
+    <a class="closing-brand" href="/" aria-label="SERGIO, back to top">SERGIO</a>
+    <p class="closing-statement">Still learning.<br>Still building.<br><em>Always engineering.</em></p>
+  </div>
+</footer>
+<script src="../assets/js/blogs.js" defer></script>
+</body>
+</html>
