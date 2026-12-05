@@ -46,10 +46,10 @@ Do not publish personal experiences, project outcomes or technical measurements 
 ## Local preview
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8126
 ```
 
-Open `http://localhost:8000/`.
+Open `http://localhost:8126/`.
 
 ## Deployment
 

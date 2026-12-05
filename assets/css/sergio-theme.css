@@ -1,19 +1,19 @@
 :root {
-  --paper: #f5f5f2;
-  --paper-2: #e8e8e5;
-  --ink: #202020;
-  --ink-2: #4f4f4b;
-  --ink-3: #6e6e68;
-  --line: #dadad5;
-  --line-strong: #a9a9a2;
-  --accent: #c9252b;
-  --accent-dark: #a91f24;
-  --deep: #171717;
-  --cream: #ffffff;
-  --red: #c9252b;
-  --red-light: #e4585d;
-  --on-dark: #f0f0ec;
-  --on-dark-2: #b4b4ae;
+  --paper: #d5d1c8;
+  --paper-2: #cbc6bc;
+  --ink: #362f28;
+  --ink-2: #574f45;
+  --ink-3: #756b5e;
+  --line: rgba(54, 47, 40, 0.16);
+  --line-strong: #a5a3a2;
+  --accent: #91806c;
+  --accent-dark: #7d6e5c;
+  --deep: #362f28;
+  --cream: #d5d1c8;
+  --red: #91806c;
+  --red-light: #a8967f;
+  --on-dark: #d5d1c8;
+  --on-dark-2: #a5a3a2;
   --font-serif: "Playfair Display", Georgia, serif;
 }
 
@@ -204,6 +204,7 @@ body {
   border-top-color: rgba(245, 245, 242, 0.2);
 }
 
+.topic-head .label,
 .topic-row .label,
 .topic-row .arrow {
   color: var(--red-light);
@@ -353,5 +354,65 @@ body {
 @media (max-width: 560px) {
   .closing-brand {
     font-size: clamp(4.4rem, 24vw, 8rem);
+  }
+}
+
+/* ---------- Shared ecosystem palette ---------- */
+
+.nav {
+  background: rgba(213, 209, 200, 0.94);
+}
+
+.featured {
+  background: var(--paper-2);
+  box-shadow: 0 22px 60px rgba(54, 47, 40, 0.08);
+}
+
+.featured-media .label {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.post-card:hover {
+  background: rgba(145, 128, 108, 0.08);
+}
+
+.topic-row {
+  border-bottom-color: rgba(213, 209, 200, 0.16);
+}
+
+.topic-list {
+  border-top-color: rgba(213, 209, 200, 0.2);
+}
+
+.callout {
+  background: rgba(145, 128, 108, 0.08);
+}
+
+.code-block {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.featured-media img,
+.post-card img,
+.article-image img {
+  filter: saturate(0.78) contrast(1.03) sepia(0.08);
+}
+
+.closing {
+  background:
+    radial-gradient(circle at 78% 12%, rgba(145, 128, 108, 0.18), transparent 30%),
+    var(--ink);
+  color: var(--on-dark);
+}
+
+.closing-simple {
+  border-top-color: rgba(213, 209, 200, 0.16);
+}
+
+@media (max-width: 560px) {
+  .hero h1 {
+    font-size: clamp(2.4rem, 12vw, 3.4rem);
   }
 }
